@@ -1,4 +1,4 @@
-Bienvenue sur le *Markdown Here* ou wiki du **language Markup**!
+Bienvenue sur le *Markdown Here* ou wiki du **language Markup**, appelé également **MDH**!
 
 Vous pensez qu'il devrait y avoir d'autre chose ici? Ajoutez le (soit là soit dans une autre page)!
 
