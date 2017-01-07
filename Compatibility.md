@@ -1,9 +1,8 @@
-Info about the places where *Markdown Here* works, including limitations and workarounds.
+Quelques infos a propos des site sur lesquels *Markdown Here* fonctionne, en incluant les limitations liées au langages et les solutions pour y remédier.
 
-If you find a new problem (or improvement!), or if you find a site that (almost) works, or if you have workflow suggestions, please edit this wiki page, or create a [Github issue](https://github.com/adam-p/markdown-here/issues), or post to the [MDH Google Group](https://groups.google.com/forum/#!forum/markdown-here).
+Si vous identifiez des nouveaux problèmes ( ou des améliorations ) ou si vous trouvez un site qui fonctionne (presque) ou si vous avez une suggestion sur la méthode de travail, s'il vous plais, editez cette page wiki ou creer une *[issue](https://github.com/adam-p/markdown-here/issues)* ou envoyez une requette à [MDH Google Group](https://groups.google.com/forum/#!forum/markdown-here).
 
-
-* [The "Works Great" Bucket](#the-works-great-bucket)
+* [Les plateforme sur lesquels cela fonctionne bien](#the-works-great-bucket)
   * [Gmail](#gmail)
   * [Inbox By Google](#inbox-by-google)
   * [Thunderbird](#thunderbird)
@@ -35,108 +34,111 @@ If you find a new problem (or improvement!), or if you find a site that (almost)
 
 
 <a name="the-works-great-bucket"/>
-### The "Works Great" Bucket
+### Les plateforme sur lesquels cela fonctionne bien
 
 <a name="gmail"/>
 #### Gmail
 
-First-class client. Works great. See open issues [here](https://github.com/adam-p/markdown-here/labels/gmail).
+Client de premier ordre. Fonctionne trés bien. Allez voir les *issue* en court [here](https://github.com/adam-p/markdown-here/labels/gmail).
+
 
 <a name="thunderbird"/>
 #### Thunderbird
 
-First-class client. Works great. See open issues [here](https://github.com/adam-p/markdown-here/labels/thunderbird).
+Client de premier ordre. Fonctionne trés bien. Allez voir les *issue* en court [here](https://github.com/adam-p/markdown-here/labels/thunderbird).
+
 
 <a name="inbox-by-google"/>
 #### Inbox By Google
 
-Comparable to Gmail. Except the MDH button doesn't enable while focus is in the "quick compose" box ([issue #221](https://github.com/adam-p/markdown-here/issues/221)) -- but it the hotkey and context menu still work there.
+Comparable à Gmail. Exepté pour le bouton MDH qui ne permet pas de se centrer rapidement sur le *"quick compose" box* ([issue #221](https://github.com/adam-p/markdown-here/issues/221)) -- mais les raccourcis et les menus contextuels fonctionne la dessus.
+
 
 <a name="google-groups"/>
 #### Google Groups
 
-*Markdown Here* works with Google Groups posts. You can use it in the GG rich compose box, or when you're posting via email. One caveat: Digest emails strip all styling. 
+*Markdown Here* fonctionne avec les posts *google groups*. Vous pouvez l'utiliser dans la *GG rich compose box* ou lorsque vous evoyez un post via email. Une mise en garde cependant : les processeurs d'email enlèvent toute les mises en forme.
 
 
 <a name="evernote"/>
 #### Evernote
 
-[A user discovered](https://github.com/adam-p/markdown-here/issues/30#issuecomment-8119861) that Markdown Here works in the [Evernote](https://www.evernote.com) web interface. It works because Evernote uses a somewhat backlevel version of [TinyMCE](#tinymce).
+[Un utilisateur à découvert](https://github.com/adam-p/markdown-here/issues/30#issuecomment-8119861) que *Markdown Here* fonctionne dans l'interfece Web d'[Evernote](https://www.evernote.com). Cela fonctionne car Evernote utilise une base de [TinyMCE](#tinymce).
 
 
 <a name="blogger"/>
 #### Blogger
 
-Works moderately well.
+Fonctionne moyennement bien.
 
-There was a styling fix for Blogger in v2.9.0, so make sure you [reset your Primary Styling CSS](Troubleshooting#getting-the-latest-primary-styling-css).
+Il y a eu un *fix* pour Blogger dans la version v2.9.0 donc soyez sur que vous ayez [réinitialisé votre feuille de CSS principale](Troubleshooting#getting-the-latest-primary-styling-css).
 
-There is currently a problem with editing a draft that was saved rendered: it's no longer possible to unrender, and the styling looks wrong (in the edit view). It was discovered that  Blogger is mangling some attributes -- like `style` and `title` (which is used for storing the original MD). I created a separate extension to work around the problem: https://github.com/adam-p/wysiwyblogger
+Il existe cependant un problème avec l’édition de brouillons qui ont été sauvegardé en forme: Il n'est plus possible de changer la mise en forme et le style à soudainement l'air *mauvais* (en vue édition). Il à été trouvé que Blogger *massacre* certains attributs -- comme le `style` et les `titres` (utilisé pour editer le *MD* original). J'ai créé une extension séparé pour traiter les problèmes : [https://github.com/adam-p/wysiwyblogger](https://github.com/adam-p/wysiwyblogger).
 
-Other caveats:
+Les autres mises en garde :
 
-* Some syntax highlighting themes with dark backgrounds don't seem to show up properly. There's an example at the bottom of [this post](http://adampersand.blogspot.ca/2013/10/mdh-test-better-blogger.html).
+* La syntaxe de mise en valeur sur fond noir semble ne pas s'afficher correctement. Vous pouvez voir un exemple au bas de [ce post](http://adampersand.blogspot.ca/2013/10/mdh-test-better-blogger.html).
 
-Thanks to [lambdaalice](https://github.com/lambdalice) for originally [reporting](https://github.com/adam-p/markdown-here/issues/89) that MDH worked with Blogger and for detailing the previous bad behaviour.
-
+Merci à [@lambdaalice](https://github.com/lambdalice) pour avoir initialement [rapporté](https://github.com/adam-p/markdown-here/issues/89) le fait que MDH fonctionne avec Blogger et avoir détaille les mauvais usages.
 
 <a name="google-sites"/>
 #### Google Sites
 
-[Google Sites](https://sites.google.com) seems to use an editor similar to Gmail and Google Groups.
+[Google Sites](https://sites.google.com) semble utiliser un éditeur similaire à Gmail et aux *Google Group*.
 
-You can see some [test pages here](https://sites.google.com/site/markdownheretest/).
-
+Vous pouvez voir quelques [pages d'exemple ici](https://sites.google.com/site/markdownheretest/).
 
 <a name="hotmail"/>
 #### Outlook.com/Hotmail
 
-Works very well. 
+Fonctionne très bien!
 
-Caveats: 
+Mise en garde :
 
-* Email received from Yahoo does not display with properly separated paragraphs. (Hotmail strips styling off `<p>` and `<div>` tags, and Yahoo uses the latter for paragraphs.)
-* No reply exclusion.
-* No forgot-to-render detection.
+* Les email reçus depuis Yahoo n'affichent pas correctement les séparations de paragraphes. (Hotmail enleve les balises `<p>` et les `<div>` et Yahoo utilise le *latter* pour les paragraphes)
+* Pas d'exclusion de réponse
+* Pas de détection d'oublis-de-mise-en-forme
 
 
 <a name="yahoo"/>
 #### Yahoo email
 
-Works very well. 
+Fonctionne trés bien.
 
-Caveats:
-* Some reply exclusion problems.
-* No forgot-to-render detection.
+Mise en gardes :
+* Certaines réponses excluent les problèmes.
+* Pas de détection d'oublis-de-mise-en-forme.
 
 
 <a name="wordpress"/>
 #### Wordpress
 
-As of version 2.9.0, earlier problems are fixed and [Wordpress](http://wordpress.com/) is working well. Part of the fix came from changes to the default styling. If you've never customized your CSS, you should click the "Reset to Default" button for the "Primary Styling CSS". If you have customized your CSS, you can [take a look at the default CSS](https://github.com/adam-p/markdown-here/blob/master/src/common/default.css) and decide what to take.
+Sur la version 2.9.0 certains problèmes ont été réglé et [Wordpress](http://wordpress.com/) fonctionne bien. Une partie du *fix* viens du chagement du style de mise en forme. Si vous avez customisé votre CSS, vous pouvez cliquer sur le bouton "Reset to default" pour reprendre le "Primary Styling CSS". Si vous avez customisé votre CSS vous pouvez [regarder le CSS par defaut](https://github.com/adam-p/markdown-here/blob/master/src/common/default.css) pour savoir quoi faire.
 
-Caveats and tips:
-* The Wordpress "Preview" button is your friend. What you see there (but not so much in the edit box) is what you get.
-* After rendering, inline code appears in a non-monospace font, but it is correctly monospace in the preview and in the finished post.
-* The section below on [Pasting vs. Typing](#pasting-vs-typing) applies here.
-* Like with the Yahoo rich controls, if the paragraph type combo is clicked, focused-element finding gets busted and Markdown Toggle stops working. See [issue #16](https://github.com/adam-p/markdown-here/issues/16).
-* In Chrome, MDH doesn't work in the drop-down post editor, due to cross-origin `iframe` restrictions. Click the "Pop-out" link and MDH will become usable in the separate window. Alternatively, use the full editor in the admin interface. (See [issue #124](https://github.com/adam-p/markdown-here/issues/124).)
-* It can be disorienting when composing to see extra (paragraph) space when hitting `Enter` once -- it looks like a blank line, but it isn't, and it's still only a single `Enter` for Markdown purposes. Some users find this disorienting, and there's [some discussion here](https://github.com/adam-p/markdown-here/issues/123) about a possible different approach to composing and styling.
+Mise en garde et astuces :
 
-Thanks to [Sina Iravanian](https://plus.google.com/116422808039109985732/posts) for originally discovering that MDH works with Wordpress.
+* Le bouton "Preview" de wordpress est votre amis! Ce que vous pouvez voir ici (mais pas tellement dans la *editing box*) est le rendus final que vous aurez.
+* Après avoir cliqué sur rendus, le code en ligne apparaît en typo *non-monospace* mais en *monospace* correcte en mode "preview" et dans le rendus final.
+* La section en dessous sur [coller VS tapper](#pasting-vs-typing) s'applique ici.
+* Comme avec le *rich controls* de Yahoo si les boutons de mise en forme de paragraphe sont *cliqué*, le ciblage d’éléments ne fonctionne plus et l'affichage Markdown non plus. [issue #16](https://github.com/adam-p/markdown-here/issues/16).
+* Dans Chrome, MDH ne fonctionne pas dans les listes déroulantes d’édition de post, ceci est dus aux restriction liées aux sources *src* des balises `iframe`. Cliquez sur le liens "Pop-out" et MDH deviendra utilisable dans une fenêtre séparé. De manière alternative, utilisez l’éditeur de l'interface *Admin* [issue #124](https://github.com/adam-p/markdown-here/issues/124).)
+* Cela peut être déstabilisant lorsque vous rééditez de nouveaux (paragraphes) espaces en appuyant sur `Enter` une fois -- cela ressemble à une ligne blanche mais ça ne l'est pas, c'est un simple `Enter` pour le langage MDH. Certains utilisateurs trouve cela destabilisant et dans [cette discution](https://github.com/adam-p/markdown-here/issues/123) à propos des differentes approches de composition et de style.
 
-Check out a [test post](http://adampritch.wordpress.com/2013/10/05/markdown-here-test-post/).
+Merci à [Sina Iravanian](https://plus.google.com/116422808039109985732/posts) pour avoir fait la découverte que le MDH fonctionne avec Wordpress.
+
+Allez voir ce [test post](http://adampritch.wordpress.com/2013/10/05/markdown-here-test-post/).
 
 
 <a name="freshdesk"/>
 #### Freshdesk
 
-[@rfay](https://github.com/rfay) [reports](https://github.com/adam-p/markdown-here/issues/227) that Markdown Here works great with the [Freshdesk](http://freshdesk.com/) ticket editor.
+[@rfay](https://github.com/rfay) [reports](https://github.com/adam-p/markdown-here/issues/227) que le langage *Markdown Here* / MDH fonctionne très bien avec le [Freshdesk](http://freshdesk.com/) *ticket* éditeur.
 
 
 <a name="fastmail"/>
 #### Fastmail
 
+[@alexandru](https://github.com/alexandru) and [@leviwheatcroft](https://github.com/leviwheatcroft) reported (via issues) that Markdown Here works with the [Fastmail](https://www.fastmail.com) webmail service.
 [@alexandru](https://github.com/alexandru) and [@leviwheatcroft](https://github.com/leviwheatcroft) reported (via issues) that Markdown Here works with the [Fastmail](https://www.fastmail.com) webmail service.
 
 Caveats:
