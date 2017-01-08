@@ -24,7 +24,7 @@ Si vous identifiez des nouveaux problèmes ( ou des améliorations ) ou si vous 
 * [Blackboard Learn](#blackboard-learn)
 * [Les outils d'éditions](#editor-tools)
   * [TinyMCE](#tinymce)
-  * [Pasting vs. Typing](#pasting-vs-typing)
+  * [Coller vs Taper](#pasting-vs-typing)
   * [CKEditor](#ckeditor)
   * [Aloha Editor](#aloha-editor)
   * [Redactor](#redactor)
@@ -216,21 +216,23 @@ MDH fonctionne trés bien dans la pluspart des endroits de ce site. Vous en trou
 <a name="editor-tools"/>
 ### Les outils d'editions
 
-There's a whole class of rich editors for use in web pages that Markdown Here woks with.
+Il existe tout un tat d'éditeur de text enrichis pour utiliser et travailler avec le langage Markdown Here
 
 <a name="tinymce"/>
 #### TinyMCE
 
-[TinyMCE](http://www.tinymce.com/) is an open source "web based Javascript HTML WYSIWYG editor control". It's used as a rich edit control by these sites (at this time), [among others](http://www.tinymce.com/enterprise/using.php): Evernote, Wordpress, Facebook (Notes). It seems to have lots of customization options for changing the way it works and what formatting it allows and doesn't. Individual sites of reasonable importance with idiosyncratic behaviour should still have a separate section on this page.
+[TinyMCE](http://www.tinymce.com/) est un éditeur de texte [WYSIWYG]() open source en Javascript HTML. Il sert d'editeur de texte enrichis pour ces differents site (pour le moment), [entre autres](http://www.tinymce.com/enterprise/using.php): Evernote, Wordpress, Facebook (Notes). Il semble qu'il y ai beaucoup d'options de modifications pour modifier la manière dont ce dernier fonctionne et permet le formatage de texte. Des sites individuels (à TinyMCE) d'importance raisonnable avec un fonctionnement similaire doivent tout de même avoir leur propre section dans cette doc. 
 
-TinyMCE inserts `<p>` elements on every `Enter` keypress. Prior to *Markdown Here* version 2.9.0, this would cause extra blank lines in code blocks, break tables, and probably other bad things. MDH's `<p>`-vs-`<br>` detection basically fixes this. (Although it will looks odd when writing, since there's more space between newlines than one expects when writing Markdown.)
+TinyMCE insert un élément `<p>` à chaque appuis sur la touche `Entrer`. En ce qui concerne le MDH V2.9.0, cela devrait faire des lignes supplémentaires blanche dans les blocs de code, couper les tableaux et probablement d'autres mauvaises choses. les elements MDH `<p>`-vs-`<br>` détecte de manière basique et règles cela. (cela pourrait paraître étrange lors de l'écriture vus qu'il y a plus d'espace entre les lignes que lorsque l'on écrit en Markdown normalement)
+
 
 <a name="pasting-vs-typing"/>
-##### Pasting vs. Typing
+##### Coller vs Taper
 
-An annoying TinyMCE oddity is that pasting plain-text is *not* the same as typing. When pasting multi-line text, line breaks (`<br>`) are inserted; when typing, paragraphs (`<p>`) are created. 
+Une chose ennuyeuse avec TinyMCE se situe lorsque l'on colle un élément textuel enrichis, ce qui ne fera pas le même résultat que l’écrire directement. Lorsque l'on colle plusieurs lignes de texte, les retours à la lignes (`<br>`) sont inséré, lorsqu'on les tapes, les paragraphes (`<p>`) sont créés.
 
-This can cause Markdown Here to be confused about what rendering method to use. So, generally speaking, it's best to not mix and match multi-line pasted and typed Markdown. And if you do paste some stuff, try to render it separately using a selection.
+Cela peux provoquer des difficulté de lecture du Markdown Here lors de l'utilisation de l'aperçus. Generallement il est preferable de faire un mix intelligent entre le "copier/coller de multi-lignes" et le MDH tapé et si vous coller des choses, essayez de les rendre séparément en utilisant une sélection.
+
 
 <a name="ckeditor"/>
 #### CKEditor
