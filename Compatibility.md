@@ -201,7 +201,6 @@ Trumblr fournis aussi l'option d'utiliser un editeur de text qui permet d'utilis
 
 [Squarespace](http://squarespace.com) est un service payant de création et d'hebergements de sites.
 
-MDH 
 MDH devrait fonctionner, mais avoir un rendus plutôt moche. cela reste à creuser.
 
 
@@ -216,7 +215,7 @@ MDH fonctionne trés bien dans la pluspart des endroits de ce site. Vous en trou
 <a name="editor-tools"/>
 ### Les outils d'editions
 
-Il existe tout un tat d'éditeur de text enrichis pour utiliser et travailler avec le langage Markdown Here
+Il existe tout un tas d'éditeur de texte enrichis pour utiliser et travailler avec le langage Markdown Here
 
 <a name="tinymce"/>
 #### TinyMCE
@@ -237,33 +236,37 @@ Cela peux provoquer des difficulté de lecture du Markdown Here lors de l'utilis
 <a name="ckeditor"/>
 #### CKEditor
 
-[CKEditor](http://ckeditor.com/) seems to be exactly the same (for our purposes) as TinyMCE -- both in what it is and how it behaves. So read that section.
+[CKEditor](http://ckeditor.com/) à l'air d'être la même chose (pour ce que nous voulons faire) que TinyMCE -- dans tous les cas. Donc allez voir [cette section](#tinymce)
 
 
 <a name="aloha-editor"/>
 #### Aloha Editor
 
-[Aloha Editor](http://www.aloha-editor.org/) is also an open source rich web editor. Like TinyMCE it inserts `<p>` elements, but unlike TinyMCE it doesn't switch to `<br>` when pasting.  Markdown Here seems to render it quite well.
+[Aloha Editor](http://www.aloha-editor.org/) est aussi un editeur de text enrichis open source. Comme TinyMCE il insert des balises `<p>` à chaque `entrer` mais a la difference qu'il ne les changes pas par de `<br>` lorsque vous collez du texte. Le rendus de Markdown Here y est plutôt pas mal.
+
 
 <a name="redactor"/>
 #### Redactor
 
-[Redactor](http://imperavi.com/redactor/) is a rich editor, like TinyMCE (but not open source). Like TinyMCE it inserts `<p>` elements, but unlike TinyMCE it doesn't switch to `<br>` when pasting. Markdown Here seems to work pretty well with it, with caveats:
+[Redactor](http://imperavi.com/redactor/) est un editeur de text enrichis, comme TinyMCE (mais pas open source). Comme ce dernier il  is a rich editor, like TinyMCE (but not open source). Comme TinyMCE il insert des balises `<p>` à chaque `entrer` mais a la difference qu'il ne les changes pas par de `<br>` lorsque vous collez du texte. Le rendus de Markdown Here y est plutôt pas mal mais il y a quelques recommendations :
 
-* Code blocks have a background colour and an outer border. This can probably be defeated with site-specific rules and `!important`. See the default Primary Styling CSS for an example used with Wordpress.
-* Some other styling stuff.
+* Les blocs de code on une couleur de background et une bordure exterieur. Cela peut probablement être enlevé avec des règles spécifique liée au site ou `!important`. Regarder dans le style CSS par defaut pour un exemple d'utilisation avec word press.
+* D'autre trucs en rapport avec le style...
+
 
 <a name="hallo"/>
 #### Hallo
 
-[Hallo](http://hallojs.org/) is a simple rich editor. Markdown Here seems to work reasonably well with it.
+[Hallo](http://hallojs.org/) est un simple editeur de texte enrichis. MDH à l'air de fonctionner pas trop mal avec ce dernier.
+
 
 <a name="wysihtml5"/>
 #### wysihtml5
 
-[wysihtml5](https://github.com/xing/wysihtml5) is also an open-source rich editor. It inserts `<br>` on each `Enter`. Markdown Here seems to work pretty well with it.
+[wysihtml5](https://github.com/xing/wysihtml5) est également un editeur de texte enrichis open source. Il insert des `<br>` à chaque `entrer`. MDH à l'air de fonctionner pas trop mal avec ce dernier.
+
 
 <a name="bootstrap-wysihtml5"/>
 ##### bootstrap-wysihtml5
 
-[bootstrap-wysihtml5](http://jhollingworth.github.io/bootstrap-wysihtml5/) is based on wysihtml5 for use with the Twitter Bootstrap web toolkit. Markdown Here works well with it as well.
+[bootstrap-wysihtml5](http://jhollingworth.github.io/bootstrap-wysihtml5/) à comme base wysihtml5 et utilise *Twitter Bootstrap web toolkit*. MDH fonctionne bien avec ce dernier.
