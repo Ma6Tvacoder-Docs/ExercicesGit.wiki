@@ -179,11 +179,12 @@ Le notepad de Facebook utilise TinyMCE comme éditeur donc MDH fonctionne à peu
 <a name="google-hangouts"/>
 ### Google Hangouts
 
-The [Google Hangouts](http://www.google.com/hangouts/) web interface supports limited rich editing -- [bold, italics, and underline](https://support.google.com/hangouts/answer/3112005). Markdown Here can format bold and italics in the interface, with caveats:
+L'interface [Google Hangouts](http://www.google.com/hangouts/) prend en compte partiellement le texte enrichis MDH -- [bold, italics, and underline](https://support.google.com/hangouts/answer/3112005) *Markdown Here* permet de mettre en place **gras** et *italic* avec certaines recommendations :
 
-* The surrounding `<p>` element makes the little compose box look oddly expanded after rendering. There's no ill effect, though.
-* In Chrome, the chat box has to be popped out of the Gmail page in order for MDH to work. This is because (I think) MDH is loaded into the Gmail page and there are cross-origin restrictions between the top `mail.google.com` page and the `talkgadget.google.com` `iframe` where the chat box is. (See [issue #124](https://github.com/adam-p/markdown-here/issues/124).)
-  * Firefox doesn't have this problem. Opera surely does. Not sure about Safari.
+* L'encadrement de balises `<p>` fait un rendus étrange lorsqu'on l'agrandis aprés le rendus. Pas d'autres problèmes liées à cela.
+* Dans Chrome, la boite de dialogue doit être détaché de la fenêtre pour que MDH fonctionne correctement. Cela provient (je pense) du fait que MDH est chargé par la page Gmail et se retrouve au carrefour entre la page `mail.google.com`, `talkgadget.google.com` et une `iframe` dans laquel se trouve la boite de dialogue. [issue #124](https://github.com/adam-p/markdown-here/issues/124).)
+* Firefox n'a pas ce problème. Opera par contre oui. PAs sure pour Safari.
+
 
 <a name="tumblr"/>
 ### Tumblr
