@@ -22,9 +22,9 @@ Si vous identifiez des nouveaux problèmes ( ou des améliorations ) ou si vous 
 * [Tumblr](#tumblr)
 * [Squarespace](#squarespace)
 * [Blackboard Learn](#blackboard-learn)
-* [Editor Tools](#editor-tools)
+* [Les outils d'éditions](#editor-tools)
   * [TinyMCE](#tinymce)
-    * [Pasting vs. Typing](#pasting-vs-typing)
+  * [Pasting vs. Typing](#pasting-vs-typing)
   * [CKEditor](#ckeditor)
   * [Aloha Editor](#aloha-editor)
   * [Redactor](#redactor)
@@ -189,31 +189,32 @@ L'interface [Google Hangouts](http://www.google.com/hangouts/) prend en compte p
 <a name="tumblr"/>
 ### Tumblr
 
-[Tumblr](http://tumblr.com) is a blogging-ish site and service. 
+[Tumblr](http://tumblr.com) est un site / service de *blogging*.
 
-It looks likes Tumblr strips out inline styles, so none of the styling in MDH will be applied. The formatting types supported by the Tumblr rich formatting toolbar seem to work fine: bold, italics, links, ordered and unordered lists, blockquotes, images. Code blocks will be left intact, but with no syntax highlighting (and inline code is completely stripped). If you work within those constraints, it's usable. [Example post here](http://adam-p.tumblr.com/post/63976503036/markdown-here-paste-test). And it's no worse than Tumblr's optional built-in Markdown renderer, as can be [seen here](http://adam-p.tumblr.com/post/64197896520/mdh-test-using-tumblrs-md-rendering).
+Il semblerait que le texte de Tumblr soit en style *inline*, donc aucun des style de MDH ne s'applique. Le style de texte enrichis supporté par Tumblr proviens d'une barre d'outils et semble fonctionner correctement : *gras*, *italic*, liens, les listes ordonnée ou à puces, les blocs de texte, les images. Les blocs de code sont laissé tel que mais sans mise en valeur de syntaxe (et le code en inline est illisible). Si vous travailler en tenant comte de ces contraintes, alors c'es gérable. [Example d'un post ici](http://adam-p.tumblr.com/post/63976503036/markdown-here-paste-test). Ce n'est pas pire que les options de rendus Trumblr pour immiter le MDH, [comme on peut le voi ici](http://adam-p.tumblr.com/post/64197896520/mdh-test-using-tumblrs-md-rendering).
 
-Tumblr also has the option to use a plaintext editor that allows the input of raw HTML. If MDH's output is pasted into that, it actually [looks pretty good](http://adam-p.tumblr.com/post/64198046456/mdh-test-pasted-html-into-plaintext-editor). There is an outstanding feature request ([#43](https://github.com/adam-p/markdown-here/issues/43)) for the ability to render to raw HTML text that would enable this workflow.
+Trumblr fournis aussi l'option d'utiliser un editeur de text qui permet d'utiliser de l'HTML. Si le rendus MDH est inséré a l'interieur, en fait [ça rend plutôt pas mal](http://adam-p.tumblr.com/post/64198046456/mdh-test-pasted-html-into-plaintext-editor). Il y a une infinité de possibilités ([#43](https://github.com/adam-p/markdown-here/issues/43)) pour permettre de rendre le texte brut en HTML ce qui rendrait ce wrkflow possible.
 
 
 <a name="squarespace"/>
 ### Squarespace
 
-[Squarespace](http://squarespace.com) is a non-free site creation and hosting service. 
+[Squarespace](http://squarespace.com) est un service payant de création et d'hebergements de sites.
 
-MDH ought to work, but looks pretty bad. Needs to be investigated.
+MDH 
+MDH devrait fonctionner, mais avoir un rendus plutôt moche. cela reste à creuser.
 
 
 <a name="blackboard-learn"/>
 ### Blackboard Learn
 
-[Blackboard Learn](https://en.wikipedia.org/wiki/Blackboard_Learn) ([official site](http://www.blackboard.com/)) is a "virtual learning environment and course management system". 
+[Blackboard Learn](https://en.wikipedia.org/wiki/Blackboard_Learn) ([site officielle](http://www.blackboard.com/)) est un "environnement virtuel d'apprentissage et de cours en ligne".
 
-MDH works well in at least some areas of the site. Details can be found in issue [#293](https://github.com/adam-p/markdown-here/issues/293).
+MDH fonctionne trés bien dans la pluspart des endroits de ce site. Vous en trouverez le detail ici [#293](https://github.com/adam-p/markdown-here/issues/293).
 
 
 <a name="editor-tools"/>
-### Editor Tools
+### Les outils d'editions
 
 There's a whole class of rich editors for use in web pages that Markdown Here woks with.
 
