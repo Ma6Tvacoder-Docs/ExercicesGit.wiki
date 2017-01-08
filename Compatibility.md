@@ -138,41 +138,42 @@ Allez voir ce [test post](http://adampritch.wordpress.com/2013/10/05/markdown-he
 <a name="fastmail"/>
 #### Fastmail
 
-[@alexandru](https://github.com/alexandru) and [@leviwheatcroft](https://github.com/leviwheatcroft) reported (via issues) that Markdown Here works with the [Fastmail](https://www.fastmail.com) webmail service.
-[@alexandru](https://github.com/alexandru) and [@leviwheatcroft](https://github.com/leviwheatcroft) reported (via issues) that Markdown Here works with the [Fastmail](https://www.fastmail.com) webmail service.
+[@alexandru](https://github.com/alexandru) and [@leviwheatcroft](https://github.com/leviwheatcroft) à remarqué (en utilisant les *issues* de GitHub) que *Markdown Here* fonctionne avec le service webmail [Fastmail](https://www.fastmail.com).
 
-Caveats:
 
-* Fastmail defaults to plaintext editing. Switch to rich edit. (You can make the switch permanent in the settings.)
-* Fastmail's default rich signature has a broken signature separator -- it uses `--` (dash-dash) instead of `-- ` (dash-dash-space). You can modify your signature in Fastmail's Settings/Accounts.
+Mises en garde :
+
+* Ne fonctionne pas en version d’édition par défaut *plaintext*, passer en texte enrichis (Il est possible de passer en texte enrichis par défaut dans les paramètres)
+* La signature enrichie par défaut de *Fastmail* à un séparateur de signature qui utilise `--` (tiret-tiret) au lieu de `-- ` (tiret-tiret-espace). Il est possible de modifier la signature dans les parametres de *Fastmail* à *Settings/Accounts*.
 
 
 <a name="protonmail"/>
 #### ProtonMail
 
-[ProtonMail](https://protonmail.ch/) is an end-to-end encrypted email service.
+[ProtonMail](https://protonmail.ch/) est une solution d'encryptage de mail end-to-end (d'un bout a l'autre).
 
-[Antonio Gil reported](https://groups.google.com/forum/#!topic/markdown-here/v2UVY_RR5LY) that Markdown Here works very well with it.
+
+[Antonio Gil reported](https://groups.google.com/forum/#!topic/markdown-here/v2UVY_RR5LY) que MDH fonctionne trés bien avec ce dernier.
 
 
 <a name="postbox"/>
 ### Postbox
 
-[Postbox](http://www.postbox-inc.com/) is a non-free desktop email client based on Thunderbird, and user [markgoodson](https://github.com/markgoodson) requested that *Markdown Here* [support it](https://github.com/adam-p/markdown-here/issues/30). The Mozilla extension now works with it, but with some major caveats:
+[Postbox](http://www.postbox-inc.com/) Est un client mail payant basé sur Thunderbird et l'utilisateur [markgoodson](https://github.com/markgoodson) à remarqué que *Markdown Here* [y est inclus](https://github.com/adam-p/markdown-here/issues/30). L'extension de Mozilla fontionne mais avec de serieuses recommandations :
 
-* There's no options page. However, you can open the "Config Editor" from the Preferences dialog and copy/paste options from Firefox's or Thunderbird's equivalent config editor (`about:config` in Firefox, "Config Editor" in Thunderbird). *Note*: Make them all string values. 
-  * I just couldn't figure out how to open a tab with the options page. This will probably require the assistance of Postbox or someone familiar with developing for it.
+* Pas de page d'options. Vous pouvez tout de même ouvrir le panneau "Config Editor" de la boite de dialogue des preferences et copier/coller les options depuis le panneau équivalent de Firefox ou de Thunderbir (about:config dans Firefox, "Config Editor" dans Thunderbird). *Note*: il faut tout convertir en *string*.
+* "Je n'ai pas trouvé comment ouvrir nouvelle fenêtre avec la page options. Il faudrait l'aide d'une personne ayant participé au développement ou étant initié du concept". 
 
 
 <a name="facebook"/>
 ### Facebook
 
-Facebook "Notes" feature users TinyMCE as its editor, so MDH kinda works. But there are caveats.
+Le notepad de Facebook utilise TinyMCE comme éditeur donc MDH fonctionne à peut prêt mais avec certaines recommandations :
 
-* The Preview function doesn't play well with Markdown Here. If write some stuff, then MDH-render, then preview, and decide to go back to edit some more... you can't un-render back to Markdown. (It has stripped out the special MDH stuff.)
-* Pasting plaintext seems to lose newlines completely. This is weird and annoying, but actually helps prevent TinyMCE's [Pasting vs. Typing](#pasting-vs-typing) confusion.
-* Only the formatting types presented on the Notes' formatting toolbar are supported, at all. If you put a Markdown code block into the edit box and MDH-render it, it will look fine in the editor, but if you preview or publish it, you'll see that it's been stripped out.
-* Italics doesn't work in preview/publish. The italicize button on the Notes' formatting toolbar behaves that same broken way as well. `Ctrl+I` works, though. It seems that Notes doesn't allow `<em>` but does allow `<i>`.
+* Le mode Aperçus ne fonctionne pas bien avec MDH. Si vous écrivez des choses, faite un rendus MDH, un aperçus puis voulez revenir en mode édition... Il n'est pas possible de revenir sur le rendus de Markdown Here. (Cela retir les elements spéciaux de MDH)
+* Coller du "texte clair" (*plaintext*) à l'air de rendre les nouvelles ligne confuses. C'est souvent étrange et ennuyeux mais aide en cas de confusion [Pasting vs. Typing](#pasting-vs-typing) de TinyMCE.
+* Seul les notes tapé dans la `formatting toolbar` sont prises en compte. Si vous mettez du code MDH dan la fenêtre d'edition et faitent un rendus MDH, cela aura l'air correcte dans l'editeur mais si vous faitent un aperçus puis le publiez, vous verrez que les elements ont été supprimé.
+* L'italic ne fonctionne pas, que ce soit en *aperçus* comme en *publié*. Le bouton Italic ne fonctionne pas non plus. `Ctrl+I` par contre fonctionne. Il semblerai que le NotePad  n'autorise pas les balises `<em>` mais autorise les balises `<i>`.
 
 
 <a name="google-hangouts"/>
