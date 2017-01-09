@@ -1,12 +1,13 @@
-This is intended as a quick reference and showcase. For more complete info, see [John Gruber's original spec](http://daringfireball.net/projects/markdown/) and the [Github-flavored Markdown info page](http://github.github.com/github-flavored-markdown/).
+Cette page est là pour référence et démonstration. Pour de infos plus complète, allez voir [*John Gruber's original spec*](http://daringfireball.net/projects/markdown/) et [*Github-flavored Markdown info page*](http://github.github.com/github-flavored-markdown/).
 
-This cheatsheet is specifically *Markdown Here's* version of Github-flavored Markdown. This differs slightly in styling and syntax from what Github uses, so what you see below might vary a little from what you get in a *Markdown Here* email, but it should be pretty close.
+Cette note est spécifique à *Mardown Here*, la version de Markdown designé pour GitHub. Elle diffère un peu en style et en syntaxe de l'utilisation classique sur GitHub, donc ce que vous allez voir ici differt un petit peu de ce que vous avez l'habitude de voir dans les @mail *Markdown Here* mais cela est tout de même assez proche.
 
-You can play around with Markdown on our [live demo page](http://www.markdown-here.com/livedemo.html).
+Pour pouvez jouer un peu avec le Markdown sur notre [*live demo page*](http://www.markdown-here.com/livedemo.html).
 
-(If you're not a Markdown Here user, check out the [Markdown Cheatsheet](./Markdown-Cheatsheet) that is not specific to MDH. But, really, you should also use Markdown Here, because it's awesome. http://markdown-here.com)
+Si vous n'êtes pas un utilisateur de *Markdown Here*, regarder [Markdown Cheatsheet](./Markdown-Cheatsheet) qui n'est pas specifique à *Markdown Here*.
 
-##### Table of Contents  
+
+##### Table des matières  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 [Lists](#lists)  
@@ -31,7 +32,7 @@ You can play around with Markdown on our [live demo page](http://www.markdown-he
 ##### H5
 ###### H6
 
-Alternatively, for H1 and H2, an underline-ish style:
+Une alternative pour les H1 et H2 en version sous-lignés :
 
 Alt-H1
 ======
@@ -47,7 +48,7 @@ Alt-H2
 ##### H5
 ###### H6
 
-Alternatively, for H1 and H2, an underline-ish style:
+Une alternative pour les H1 et H2 en version sous-lignés :
 
 Alt-H1
 ======
@@ -59,22 +60,23 @@ Alt-H2
 ## Emphasis
 
 ```no-highlight
-Emphasis, aka italics, with *asterisks* or _underscores_.
 
-Strong emphasis, aka bold, with **asterisks** or __underscores__.
+Les accentuation comme l'italique avec *asterisks* ou _underscores_.
 
-Combined emphasis with **asterisks and _underscores_**.
+Le gras, aka bold avec **asterisks** or __underscores__.
 
-Strikethrough uses two tildes. ~~Scratch this.~~
+Les deux combinés **asterisks and _underscores_**.
+
+L'utilisation du barré en utlisant deux tildes ~~Scratch this.~~
 ```
 
-Emphasis, aka italics, with *asterisks* or _underscores_.
+Les accentuation comme l'italique avec *asterisks* ou _underscores_.
 
-Strong emphasis, aka bold, with **asterisks** or __underscores__.
+Le gras, aka bold avec **asterisks** or __underscores__.
 
-Combined emphasis with **asterisks and _underscores_**.
+Les deux combinés **asterisks and _underscores_**.
 
-Strikethrough uses two tildes. ~~Scratch this.~~
+L'utilisation du barré en utlisant deux tildes ~~Scratch this.~~
 
 
 <a name="lists"/>
