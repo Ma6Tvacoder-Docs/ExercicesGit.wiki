@@ -2,7 +2,7 @@ Cette page est là pour référence et démonstration. Pour de infos plus compl�
 
 Cette note est spécifique à *Mardown Here*, la version de Markdown designé pour GitHub. Elle diffère un peu en style et en syntaxe de l'utilisation classique sur GitHub, donc ce que vous allez voir ici differt un petit peu de ce que vous avez l'habitude de voir dans les @mail *Markdown Here* mais cela est tout de même assez proche.
 
-Pour pouvez jouer un peu avec le Markdown sur notre [*live demo page*](http://www.markdown-here.com/livedemo.html).
+Vous pouvez jouer un peu avec le Markdown sur notre [*live demo page*](http://www.markdown-here.com/livedemo.html).
 
 Si vous n'êtes pas un utilisateur de *Markdown Here*, regarder [Markdown Cheatsheet](./Markdown-Cheatsheet) qui n'est pas specifique à *Markdown Here*.
 
@@ -57,35 +57,37 @@ Alt-H2
 ------
 
 <a name="emphasis"/>
-## Emphasis
+## Emphases
 
 ```no-highlight
 
-Les accentuation comme l'italique avec *asterisks* ou _underscores_.
+Les accentuation comme l'italique avec *astérisques* ou _underscores_.
 
-Le gras, aka bold avec **asterisks** or __underscores__.
+Le gras, aka bold avec **astérisques** ou __underscores__.
 
-Les deux combinés **asterisks and _underscores_**.
+Les deux combinés **astérisques et _underscores_**.
 
-L'utilisation du barré en utlisant deux tildes ~~Scratch this.~~
+L'utilisation du barré en utilisant deux tildes ~~Scratch this.~~
 ```
 
-Les accentuation comme l'italique avec *asterisks* ou _underscores_.
+Les accentuation comme l'italique avec *astérisques* ou _underscores_.
 
-Le gras, aka bold avec **asterisks** or __underscores__.
+Le gras, *aka* bold avec **asterisks** or __underscores__.
 
 Les deux combinés **asterisks and _underscores_**.
 
-L'utilisation du barré en utlisant deux tildes ~~Scratch this.~~
+L'utilisation du barré en utilisant deux tildes ~~Scratch this.~~
 
 
 <a name="lists"/>
 ## Lists
 
 ```no-highlight
-1. First ordered list item
-2. Another item
-  * Unordered sub-list. 
+1. Premier élément de la liste
+2. Un autre élément
+  * Un sous élément non-ordonné
+
+1. 
 1. Actual numbers don't matter, just that it's a number
   1. Ordered sub-list
 4. And another item.  
