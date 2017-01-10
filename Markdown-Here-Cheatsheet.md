@@ -87,43 +87,44 @@ L'utilisation du barré en utilisant deux tildes ~~Scratch this.~~
 2. Un autre élément
   * Un sous élément non-ordonné
 
-1. 
-1. Actual numbers don't matter, just that it's a number
-  1. Ordered sub-list
-4. And another item.  
+1. En réalité, le chiffre ne compte pas, c'est jute un chiffre.
+  1. Une liste sous-ordonnée
+4. Et un autre élément
    
-   Some text that should be aligned with the above item.
+   Du texte qui doit s'aligner avec l'élément supérieur.
 
-* Unordered list can use asterisks
-- Or minuses
-+ Or pluses
+* Une liste non ordonnée peut utiliser un astérisque
+- ou un signe moins
++ ou un signe plus
 ```
 
-1. First ordered list item
-2. Another item
-  * Unordered sub-list. 
-1. Actual numbers don't matter, just that it's a number
-  1. Ordered sub-list
-4. And another item.  
-   
-   Some text that should be aligned with the above item.
+1. Premier élément de la liste
+2. Un autre élément
+  * Un sous élément non-ordonné
 
-* Unordered list can use asterisks
-- Or minuses
-+ Or pluses
+1. En réalité, le chiffre ne compte pas, c'est jute un chiffre.
+  1. Une liste sous-ordonnée
+4. Et un autre élément
+   
+   Du texte qui doit s'aligner avec l'élément supérieur.
+
+* Une liste non ordonnée peut utiliser un astérisque
+- ou un signe moins
++ ou un signe plus
 
 <a name="links"/>
 ## Links
 
-There are two ways to create links.
+Il y a deux façons de creer un liens.
 
 ```no-highlight
-[I'm an inline-style link](https://www.google.com)
+[Je suis un élément de lien en ligne](https://www.google.com)
 
-[I'm a reference-style link][Arbitrary case-insensitive reference text]
+[Je suis un lien de référence stylisé][Arbitrary case-insensitive reference text]
 
-[You can use numbers for reference-style link definitions][1]
+[Vous pouvez utiliser la définition d'un numéro de liens de référence][1]
 
+Ou le laisser 
 Or leave it empty and use the [link text itself]
 
 URLs and URLs in angle brackets will automatically get turned into links. 
