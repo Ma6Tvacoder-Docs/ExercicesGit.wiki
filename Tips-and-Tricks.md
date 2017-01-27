@@ -1,10 +1,10 @@
-Please add any tips and tricks that you come up with. For now it'll be a flat list and we'll add structure as needed.
+Merci d’ajouter tous les conseils et astuces que vous pourrez trouver. Pour le moment ce sera une simple liste qui sera organisée selon les besoins.
 
-##### Table of Contents  
+##### Sommaire  
 
-[Pasting from Clipboard (without tears)](#pasting)  
-[Using an email signature](#sigs)  
-[Footnotes](#footnotes)  
+[Coller depuis le Presse-papier (sans soucis)](#pasting)  
+[Utiliser une signature mail](#sigs)  
+[Notes de bas de page](#footnotes)  
 [Using other TeX math formulae renderers](#tex)  
 [Changing the Main Font (and other overall styles)](#mainfont)  
 [Getting fancy with inline HTML](#inlinehtml)  
@@ -14,40 +14,42 @@ Please add any tips and tricks that you come up with. For now it'll be a flat li
 [Using Header Anchor Links](#header-anchors)
 
 <a name="pasting" href="#"></a>
-Pasting from Clipboard (without tears)
+Coller depuis le Presse-papier (sans soucis)
 ======================
 
-If text is pasted from the clipboard with formatting intact, it can negatively impact the rendering of Markdown (i.e., it can make it super messed up). When pasting into an email that you plan on rendering with Markdown Here, you should try to paste as plain text.
+Un texte copié-collé depuis le presse-papier avec sa mise en forme d’origine peut avoir un impact négatif sur l’affichage de Markdown (c-à-d que cela peut le désorganiser complètement). Pour coller un texte dans un e-mail que vous voulez afficher avec Markdown Here, essayez de le coller en texte brut.
 
-### Windows and Linux
 
-- **Chrome**: Context menu: "Paste as plain text". Hotkey: `Ctrl+Shift+V`.
-- **Firefox**: There doesn't seem to be a menu item. Hotkey: `Ctrl+Shift+V`.
-- **Thunderbird, Postbox**: _Edit_ menu and context menu: "Paste Without Formatting". Hotkey: `Ctrl+Shift+V`.
+### Windows et Linux
 
-(Linux: Tested on Xubuntu.)
+- **Chrome**: Menu contextuel : "Coller en texte brut". Raccourci : `Ctrl+Shift+V`.
+- **Firefox**: Pas de menu contextuel apparemment. Raccourci : `Ctrl+Shift+V`.
+- **Thunderbird, Postbox**: Menu _Editer_ puis menu contextuel : "Coller Sans Mise en forme". Raccourci : `Ctrl+Shift+V`.
+
+(Linux: Testé sur Xubuntu.)
+
 
 ### Mac OS X
 
-- **Chrome**: _Edit_ menu and context menu: "Paste and Match Style". Hotkey: ⇧⌘V (`Shift+Command+V`).
-- **Firefox**: There doesn't seem to be a menu item. Hotkey: ⇧⌘V (`Shift+Command+V`).
-- **Thunderbird, Postbox**: _Edit_ menu and context menu: "Paste Without Formatting". Hotkey: ⇧⌘V (`Shift+Command+V`).
+- **Chrome**: Menu _Editer_ puis menu contextuel : "Coller avec mise en forme". Raccourci : ⇧⌘V (`Shift+Command+V`).
+- **Firefox**: Pas de menu contextuel apparemment. Raccourci : ⇧⌘V (`Shift+Command+V`).
+- **Thunderbird, Postbox**: Menu _Editer_ puis menu contextuel : "Coller Sans Mise en forme". Raccourci : ⇧⌘V (`Shift+Command+V`).
 
 
 <a name="sigs" href="#"></a>
-Using email signatures
+Utiliser une signature mail
 ======================
 
-Email signatures are automatically excluded from conversion. Specifically, anything after the semi-standard `'-- '` (note the trailing space) is left alone.
+Les signatures de mail sont automatiquement exclues de la conversion. De façon pratique, tout ce qui vient après la syntaxe semi-standard `'-- '` (notez l'espace vide) est ignoré.
 
-Note that Hotmail and Yahoo do not automatically add the `'-- '` to signatures, so you have to add it yourself.
+A savoir : Hotmail et Yahoo n'ajoutent pas automatiquement le `'-- '` aux signatures, aussi vous devrez le faire vous-même.
 
 
 <a name="footnotes" href="#"></a>
-Footnotes
+Notes de bas de page
 ======================
 
-Below is a copy-paste of a workaround described in the [feature request/issue](https://github.com/adam-p/markdown-here/issues/94) for adding footnotes:
+Ci-dessous vous trouverez un copié-collé d'une solution palliative décrite dans la [présentation de la request/issue](https://github.com/adam-p/markdown-here/issues/94) pour ajouter des notes de bas de page :
 
 I thought of a bit of a hack you can use to emulate your footnotes: put inline HTML `<sup>` tags<sup>1</sup>. What I just did there looks like this: `<sup>1</sup>`. Then you can put a numbered list<sup>2</sup> at the bottom with the actual footnotes. 
 
